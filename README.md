@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/astraplay-dev/astraplay_vast/assets/0.1.0/logo.png" width="240" alt="AstraPlay">
+
 # astraplay_vast
 
 Reads VAST and VMAP video ads, plays them through your own player and sends the
