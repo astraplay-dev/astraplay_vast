@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VAST version="2.0">
+  <Ad id="ad-20">
+    <InLine>
+      <AdSystem version="1.0">Test Server</AdSystem>
+      <AdTitle>  Two point zero  </AdTitle>
+      <Impression id="first">
+        <![CDATA[ https://ads.example.com/impression ]]>
+      </Impression>
+      <Impression><![CDATA[https://other.example.com/impression]]></Impression>
+      <Error><![CDATA[https://ads.example.com/error?code=[ERRORCODE]]]></Error>
+      <Creatives>
+        <Creative id="cr-1" AdID="adid-1" sequence="1">
+          <Linear>
+            <Duration>00:00:30</Duration>
+            <TrackingEvents>
+              <Tracking event="start"><![CDATA[https://ads.example.com/start]]></Tracking>
+              <Tracking event="complete"><![CDATA[https://ads.example.com/complete]]></Tracking>
+            </TrackingEvents>
+            <VideoClicks>
+              <ClickThrough><![CDATA[https://www.example.com/landing]]></ClickThrough>
+              <ClickTracking><![CDATA[https://ads.example.com/click]]></ClickTracking>
+              <ClickTracking><![CDATA[https://other.example.com/click]]></ClickTracking>
+            </VideoClicks>
+            <MediaFiles>
+              <MediaFile delivery="progressive" type="video/mp4" bitrate="500"
+                  width="640" height="360" codec="H.264">
+                <![CDATA[https://cdn.example.com/ad-360.mp4]]>
+              </MediaFile>
+              <MediaFile delivery="streaming" type="application/x-mpegURL"
+                  minBitrate="300" maxBitrate="3000" width="1280" height="720">
+                <![CDATA[https://cdn.example.com/ad.m3u8]]>
+              </MediaFile>
+            </MediaFiles>
+          </Linear>
+        </Creative>
+        <Creative>
+          <CompanionAds>
+            <Companion width="300" height="250">
+              <StaticResource creativeType="image/png"><![CDATA[https://cdn.example.com/c.png]]></StaticResource>
+            </Companion>
+          </CompanionAds>
+        </Creative>
+        <Creative>
+          <NonLinearAds>
+            <NonLinear width="480" height="70">
+              <StaticResource creativeType="image/png"><![CDATA[https://cdn.example.com/n.png]]></StaticResource>
+            </NonLinear>
+          </NonLinearAds>
+        </Creative>
+      </Creatives>
+    </InLine>
+  </Ad>
+</VAST>

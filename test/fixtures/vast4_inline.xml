@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VAST version="4.2" xmlns="http://www.iab.com/VAST" xmlns:x="http://example.com/x">
+  <Ad id="ad-42" adType="video">
+    <InLine>
+      <AdSystem>Test Server</AdSystem>
+      <AdTitle>Four point two</AdTitle>
+      <AdServingId>serving-1</AdServingId>
+      <Impression><![CDATA[https://ads.example.com/impression]]></Impression>
+      <x:Unknown>ignored</x:Unknown>
+      <AdVerifications>
+        <Verification vendor="example.com">
+          <TrackingEvents>
+            <Tracking event="verificationNotExecuted"><![CDATA[https://verify.example.com/no]]></Tracking>
+          </TrackingEvents>
+        </Verification>
+      </AdVerifications>
+      <Extensions>
+        <Extension type="x">
+          <Impression><![CDATA[https://ignored.example.com/impression]]></Impression>
+        </Extension>
+      </Extensions>
+      <Creatives>
+        <Creative id="cr-42" sequence="1">
+          <UniversalAdId idRegistry="example">UID-1</UniversalAdId>
+          <CreativeExtensions><CreativeExtension/></CreativeExtensions>
+          <Linear skipoffset="25%">
+            <Duration>00:00:20</Duration>
+            <TrackingEvents>
+              <Tracking event="progress" offset="00:00:05"><![CDATA[https://ads.example.com/p5]]></Tracking>
+              <Tracking event="progress" offset="80%"><![CDATA[https://ads.example.com/p80]]></Tracking>
+              <Tracking event="midpoint"><![CDATA[https://ads.example.com/midpoint]]></Tracking>
+            </TrackingEvents>
+            <MediaFiles>
+              <Mezzanine delivery="progressive" type="video/mp4" width="3840" height="2160">
+                <![CDATA[https://cdn.example.com/mezzanine.mp4]]>
+              </Mezzanine>
+              <MediaFile id="m1" delivery="progressive" type="video/mp4" bitrate="2000"
+                  width="1280" height="720">
+                <![CDATA[https://cdn.example.com/ad-720.mp4]]>
+              </MediaFile>
+              <InteractiveCreativeFile type="text/html"><![CDATA[https://cdn.example.com/i.html]]></InteractiveCreativeFile>
+            </MediaFiles>
+          </Linear>
+        </Creative>
+      </Creatives>
+    </InLine>
+  </Ad>
+</VAST>

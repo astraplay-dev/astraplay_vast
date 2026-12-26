@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VAST version="4.2">
+  <Ad id="empty"/>
+  <Ad id="wrapper-without-uri"><Wrapper><VASTAdTagURI>   </VASTAdTagURI></Wrapper></Ad>
+  <Ad id="kept" sequence="abc">
+    <InLine>
+      <Impression></Impression>
+      <Impression>not a url</Impression>
+      <Impression>http://[broken</Impression>
+      <Impression>/relative/path</Impression>
+      <Impression>https://ads.example.com/good</Impression>
+      <Creatives>
+        <Creative sequence="first">
+          <Linear skipoffset="150%">
+            <Duration>soon</Duration>
+            <TrackingEvents>
+              <Tracking event="progress" offset="later"><![CDATA[https://ads.example.com/bad-offset]]></Tracking>
+              <Tracking event="progress"><![CDATA[https://ads.example.com/no-offset]]></Tracking>
+              <Tracking><![CDATA[https://ads.example.com/no-event]]></Tracking>
+              <Tracking event="start">nope</Tracking>
+              <Tracking event="pause"><![CDATA[https://ads.example.com/pause]]></Tracking>
+            </TrackingEvents>
+            <VideoClicks>
+              <ClickThrough>nope</ClickThrough>
+              <ClickTracking>nope</ClickTracking>
+            </VideoClicks>
+            <MediaFiles>
+              <MediaFile delivery="progressive" type="video/mp4"></MediaFile>
+              <MediaFile delivery="progressive" type="video/mp4">ad.mp4</MediaFile>
+              <MediaFile delivery="progressive" type="video/mp4" width="wide" height="-1" bitrate="">
+                <![CDATA[https://cdn.example.com/ok.mp4]]>
+              </MediaFile>
+            </MediaFiles>
+          </Linear>
+        </Creative>
+      </Creatives>
+    </InLine>
+  </Ad>
+</VAST>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VAST version="4.2">
+  <Ad id="third" sequence="3"><InLine><AdTitle>c</AdTitle></InLine></Ad>
+  <Ad id="spare"><InLine><AdTitle>s</AdTitle></InLine></Ad>
+  <Ad id="first" sequence="1"><InLine><AdTitle>a</AdTitle></InLine></Ad>
+  <Ad id="second" sequence="2"><Wrapper><VASTAdTagURI>https://ads.example.com/w</VASTAdTagURI></Wrapper></Ad>
+</VAST>

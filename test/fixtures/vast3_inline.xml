@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VAST version="3.0">
+  <Ad id="ad-30">
+    <InLine>
+      <AdSystem>Test Server</AdSystem>
+      <AdTitle>Three point zero</AdTitle>
+      <Impression><![CDATA[https://ads.example.com/impression]]></Impression>
+      <Creatives>
+        <Creative adId="adid-3">
+          <Linear skipoffset="00:00:05.500">
+            <Duration>00:01:00.250</Duration>
+            <MediaFiles>
+              <MediaFile delivery="progressive" type="video/mp4" width="1920" height="1080">
+                <![CDATA[https://cdn.example.com/ad-1080.mp4]]>
+              </MediaFile>
+            </MediaFiles>
+          </Linear>
+        </Creative>
+      </Creatives>
+    </InLine>
+  </Ad>
+</VAST>

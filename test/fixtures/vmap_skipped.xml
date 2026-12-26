@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<x:VMAP xmlns:x="http://www.iab.net/videosuite/vmap" xmlns:o="https://other.example.com" version="1.0">
+  <x:AdBreak timeOffset="start" breakId="custom">
+    <x:AdSource><x:CustomAdData templateType="other">data</x:CustomAdData></x:AdSource>
+  </x:AdBreak>
+  <x:AdBreak timeOffset="start" breakId="no-source"/>
+  <x:AdBreak timeOffset="start" breakId="bad-url">
+    <x:AdSource><x:AdTagURI>ftp://ads.example.com/a</x:AdTagURI></x:AdSource>
+  </x:AdBreak>
+  <x:AdBreak timeOffset="start" breakId="empty-inline">
+    <x:AdSource><x:VASTAdData/></x:AdSource>
+  </x:AdBreak>
+  <x:AdBreak breakId="no-offset">
+    <x:AdSource><x:AdTagURI>https://ads.example.com/a</x:AdTagURI></x:AdSource>
+  </x:AdBreak>
+  <x:AdBreak timeOffset="#0" breakId="position-zero">
+    <x:AdSource><x:AdTagURI>https://ads.example.com/a</x:AdTagURI></x:AdSource>
+  </x:AdBreak>
+  <x:AdBreak timeOffset="101%" breakId="over">
+    <x:AdSource><x:AdTagURI>https://ads.example.com/a</x:AdTagURI></x:AdSource>
+  </x:AdBreak>
+  <o:AdBreak timeOffset="start" breakId="foreign">
+    <x:AdSource><x:AdTagURI>https://ads.example.com/a</x:AdTagURI></x:AdSource>
+  </o:AdBreak>
+  <x:Extensions><x:AdBreak timeOffset="start" breakId="nested"/></x:Extensions>
+  <x:AdBreak timeOffset="start" breakId="kept" repeatAfter="00:00:00">
+    <x:AdSource><x:AdTagURI>https://ads.example.com/kept</x:AdTagURI></x:AdSource>
+  </x:AdBreak>
+</x:VMAP>

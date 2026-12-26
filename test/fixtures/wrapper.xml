@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VAST version="4.1">
+  <Ad id="wrapper-1">
+    <Wrapper followAdditionalWrappers="false" allowMultipleAds="true" fallbackOnNoAd="0">
+      <AdSystem>Reseller</AdSystem>
+      <Impression><![CDATA[https://wrap.example.com/impression]]></Impression>
+      <VASTAdTagURI>
+        <![CDATA[https://ads.example.com/vast?a=1&b=2]]>
+      </VASTAdTagURI>
+      <Error><![CDATA[https://wrap.example.com/error]]></Error>
+      <Creatives>
+        <Creative>
+          <Linear>
+            <TrackingEvents>
+              <Tracking event="start"><![CDATA[https://wrap.example.com/start]]></Tracking>
+            </TrackingEvents>
+            <VideoClicks>
+              <ClickTracking><![CDATA[https://wrap.example.com/click]]></ClickTracking>
+            </VideoClicks>
+          </Linear>
+        </Creative>
+      </Creatives>
+    </Wrapper>
+  </Ad>
+  <Ad id="wrapper-2">
+    <Wrapper>
+      <AdSystem>Reseller</AdSystem>
+      <VASTAdTagURI>https://ads.example.com/plain</VASTAdTagURI>
+    </Wrapper>
+  </Ad>
+</VAST>
