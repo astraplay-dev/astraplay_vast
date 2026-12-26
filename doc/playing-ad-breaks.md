@@ -126,7 +126,7 @@ later version of this package is a breaking change.
 tracking; open `clickThroughUrl` of the state yourself.
 
 See [`example/main.dart`](https://github.com/astraplay-dev/astraplay_vast/blob/main/example/main.dart) for a program that runs. The LG webOS example app in
-[`astraplay_webos`](https://pub.dev/packages/astraplay_webos) shows a host for the
+[`astraplay_webos`](https://github.com/astraplay-dev/astraplay_webos) shows a host for the
 `video_player` plugin.
 
 ## What the session does
