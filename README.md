@@ -287,7 +287,7 @@ package is not enough.
 | Package | What it is |
 |---|---|
 | [`astraplay`](https://pub.dev/packages/astraplay) | Player controls for Flutter TV apps |
-| [`astraplay_webos`](https://pub.dev/packages/astraplay_webos) | `video_player` backend for LG webOS TVs |
+| [`astraplay_webos`](https://github.com/astraplay-dev/astraplay_webos) | `video_player` backend for LG webOS TVs |
 | `astraplay_vast` | VAST and VMAP ads in pure Dart (this package) |
 
 ## Contributing
